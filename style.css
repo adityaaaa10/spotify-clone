@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.body {
+    background-color: black;
+    color: white;
+}
+
+.logo {
+    height: 25px;
+    width: 80px;
+
+}
+
+.left {
+    width: 25vw;
+    padding: 10px;
+}
+
+.right {
+    width: 72vw;
+    margin: 16px 0px;
+    position: relative;
+
+}
+
+.home ul li {
+    width: 20px;
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    padding-top: 14px;
+    font-weight: bold;
+}
+
+.lib {
+    height: 74vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.heading {
+    width: 100%;
+    display: flex;
+    gap: 16px;
+    padding-top: 14px;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    font-size: 10px;
+    padding: 15px 0;
+    margin-top: auto;
+}
+
+.footer a {
+    color: grey;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(32, 32, 32);
+}
+
+.header>* {
+    padding: 20px;
+}
+
+.playlist {
+    padding: 16px;
+
+}
+
+.cardContainer {
+    margin: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    overflow-y: scroll;
+    max-height: 70vh;
+}
+
+.card {
+
+    width: 160px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #252525;
+    position: relative;
+
+}
+
+.card>* {
+    font-size: 12px;
+    padding-top: 8px;
+}
+
+.card img {
+    width: 100%;
+    object-fit: contain;
+}
+
+.play {
+    position: absolute;
+    top: 120px;
+    left: 120px;
+    transition: all 1s ease-out;
+    opacity: 0;
+}
+
+.buttons>* {
+    margin: 0px 12px;
+}
+
+.sign {
+    background-color: rgb(34, 34, 34);
+    color: rgb(135, 134, 134);
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.sign:hover {
+    font-size: 18px;
+    color: white;
+}
+
+.login {
+    width: 80px;
+    border-radius: 28px;
+    color: black;
+    padding: 10px;
+    border: white;
+}
+
+.login:hover {
+    width: 83px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.playbar {
+    position: fixed;
+    bottom: 0;
+    background-color: #181818;
+    width: 68vw;
+    padding: 7px;
+    display: flex;
+    gap: 24px;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+}
+.playbar svg {
+  display: block;
+}
+.songbutton {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.songList {
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px 0;
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.songList::-webkit-scrollbar {
+    display: none;
+}
+
+.songList ul {
+    padding: 0;
+    margin: 0;
+}
+
+.songList ul li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 12px;
+    margin: 10px 0;
+    border: 1px solid #3a3a3a;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.songList ul li:hover {
+    background-color: #2a2a2a;
+}
+
+.songList ul li img:first-child {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+}
+
+.info {
+    flex: 1;
+    min-width: 0;
+    margin-right: 10px;
+}
+
+.info div:first-child {
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.info div:first-child {
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.2;
+
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+
+    white-space: normal;
+}
+
+.playnow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.playnow span {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.playnow img {
+    width: 24px;
+    height: 24px;
+}
+.songList {
+    height: 60vh;
+    overflow-y: auto;
+    padding: 10px 0 80px 0;
+
+    /* Hide scrollbar */
+    scrollbar-width: none;      /* Firefox */
+    -ms-overflow-style: none;   /* IE & Edge */
+}
+
+.songList::-webkit-scrollbar {
+    display: none;              /* Chrome, Safari, Edge */
+}

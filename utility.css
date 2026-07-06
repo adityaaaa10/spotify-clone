@@ -1,0 +1,47 @@
+.border{
+    border: 2px solid red;
+}
+.justify-centre{
+    justify-content: center;
+}
+.item-centre{
+    align-items: center;
+}
+.flex{
+    display: flex;
+}
+.bg-black{
+    background-color: black;
+    color: white;
+}
+.invert{
+filter: invert(1);
+}
+.bg-grey{
+    background-color: #121212;
+}
+.m1{
+    margin: 5px;
+}
+.p1{
+    padding: 10px;
+}
+.rounded{
+    border-radius: 15px;
+}
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
